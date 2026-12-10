@@ -13,7 +13,7 @@ I am interested in careers in:
 - Risk Consulting
 - Corporate Finance
 - Business Analytics
-- Financial Markets
+- Corporate Banking
 
 ### Experience
 
