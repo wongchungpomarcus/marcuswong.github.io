@@ -1,30 +1,30 @@
 ---
 layout: single
 title: "About"
-permalink: /
+permalink: / 
 author_profile: true
 ---
 
-## WONG, Chung Po Marcus
+**Welcome to my portfolio.** I am a final-year BBA (Accounting & Finance) student at the University of Hong Kong, passionate about leveraging data and financial insights to drive business decisions.
 
-I am a Final Year BBA (Accounting & Finance) student at the University of Hong Kong.
+### Areas of Interest
+I am actively seeking opportunities in the following areas:
+*   Risk Consulting
+*   Corporate Finance
+*   Business Analytics
+*   Corporate Banking
 
-I am interested in careers in:
+### Professional Experience
+Through my internships, I have gained hands-on experience across consulting, corporate finance, and auditing:
 
-- Risk Consulting
-- Corporate Finance
-- Business Analytics
-- Corporate Banking
+*   **Risk Consulting Intern** | EY
+*   **Financial Control Intern** | CLP
+*   **Advisory Intern** | PwC
+*   **Audit Intern** | K S Li & Company
 
-### Experience
+### Let's Connect
+I am always open to discussing new opportunities, industry trends, or potential collaborations. 
 
-- EY Risk Consulting Intern
-- CLP Financial Control Intern
-- PwC Advisory Intern
-- K S Li & Company Audit Intern
-
-### Contact
-
-- Email: wongcpmarcus2@gmail.com
-- LinkedIn: https://www.linkedin.com/in/marcus-wong-226378314
-- GitHub: https://github.com/wongchungpomarcus
+*   **Email:** [wongcpmarcus2@gmail.com](mailto:wongcpmarcus2@gmail.com)
+*   **LinkedIn:** [Connect with me on LinkedIn](https://www.linkedin.com/in/marcus-wong-226378314)
+*   **GitHub:** [View my code on GitHub](https://github.com/wongchungpomarcus)
