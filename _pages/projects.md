@@ -27,3 +27,4 @@ Examined whether corporate innovation creates measurable shareholder value and w
 ### Deliverables
 
 📄 [View Full Research Report](https://wongchungpomarcus.github.io/analysing-corporate-innovation/)
+💻 [View GitHub Repository](https://github.com/wongchungpomarcus/analysing-corporate-innovation)
