@@ -8,7 +8,7 @@ author_profile: true
 
 I am a Final Year BBA (Accounting & Finance) student at the University of Hong Kong.
 
-My interests include:
+I am interested in careers in:
 
 - Risk Consulting
 - Corporate Finance
