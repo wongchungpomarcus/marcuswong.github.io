@@ -1,8 +1,29 @@
 ---
-permalink: /about/
 title: "About"
+permalink: /about/
+author_profile: true
 ---
 
-Tempor velit sint sunt ipsum tempor enim ad qui ullamco. Est dolore anim ad velit duis dolore minim sunt aliquip amet commodo labore. Ut eu pariatur aute ea aute excepteur laborum. Esse ea esse excepteur minim mollit qui cillum excepteur ex dolore magna. Labore deserunt fugiat incididunt incididunt sint ea. Consequat dolore aute laboris quis proident quis non et est consectetur ex eiusmod sit culpa.
+## WONG, Chung Po Marcus
 
-Cupidatat ea do et in excepteur in. Ad nostrud ut est esse eu duis ea sunt eiusmod. Aliquip tempor veniam sint elit fugiat. Velit incididunt laboris amet incididunt labore dolore irure velit excepteur commodo deserunt laborum. Consectetur eu fugiat veniam veniam Lorem labore magna eiusmod. Ea occaecat reprehenderit pariatur consectetur minim labore ut aliquip.
+I am a Final Year BBA (Accounting & Finance) student at the University of Hong Kong.
+
+My interests include:
+
+- Risk Consulting
+- Corporate Finance
+- Business Analytics
+- Financial Markets
+
+### Experience
+
+- EY Risk Consulting Intern
+- CLP Financial Control Intern
+- PwC Advisory Intern
+- K S Li & Company Audit Intern
+
+### Contact
+
+- Email: wongcpmarcus2@gmail.com
+- LinkedIn: https://www.linkedin.com/in/marcus-wong-226378314
+- GitHub: https://github.com/wongchungpomarcus
