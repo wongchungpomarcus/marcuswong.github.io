@@ -43,6 +43,6 @@ Using data from WRDS Patent, Compustat, and CRSP, I analysed 40,330 firm-year ob
 - Statistical Modelling
 - Data Visualisation
 
-### Report
+### Deliverables
 
-[View Full Report](/index.html)
+📄 [View Full Research Report](https://wongchungpomarcus.github.io/analysing-corporate-innovation/)
