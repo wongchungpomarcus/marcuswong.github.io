@@ -1,26 +1,23 @@
 <style>
-  /* 1. Fix the profile picture (target the image directly) */
-  img.author__avatar,
-  .author__avatar img {
+  /* 1. Force the entire sidebar container to stay 100% visible */
+  .sidebar {
+    opacity: 1 !important;
+  }
+
+  /* 2. Ensure the profile picture doesn't have its own fade effect */
+  .author__avatar img,
+  img.author__avatar {
     opacity: 1 !important;
     filter: grayscale(0%) !important;
     -webkit-filter: grayscale(0%) !important;
   }
 
-  /* 2. Fix the name, bio, and link text */
-  .sidebar .author__name,
-  .sidebar .author__bio,
-  .sidebar .author__urls a,
-  .sidebar .author__urls span,
-  .sidebar .author__urls i {
-    color: #222222 !important;
+  /* 3. Force all links and text inside the sidebar to stay solid */
+  .sidebar *,
+  .sidebar a,
+  .sidebar p,
+  .sidebar span,
+  .sidebar i {
     opacity: 1 !important;
-    font-weight: 500;
-  }
-
-  /* 3. Fix the hover state (keep it dark when hovering) */
-  .sidebar .author__urls a:hover {
-    color: #000000 !important;
-    text-decoration: underline;
   }
 </style>
