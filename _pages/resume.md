@@ -1,7 +1,7 @@
 ---
 title: "Resume"
 permalink: /resume/
-author_profile: true
+author_profile: false
 ---
 
 # WONG, Chung Po Marcus
