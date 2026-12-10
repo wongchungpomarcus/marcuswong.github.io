@@ -1,15 +1,26 @@
 <style>
-  /* Force bio text and links to be dark */
-  .sidebar .author__bio,
-  .sidebar .author__urls a,
-  .sidebar .author__urls span {
-    color: #222222 !important;
-    opacity: 1 !important;
-  }
-
-  /* Force the profile picture to be 100% visible and colorful */
+  /* 1. Fix the profile picture (target the image directly) */
+  img.author__avatar,
   .author__avatar img {
     opacity: 1 !important;
     filter: grayscale(0%) !important;
+    -webkit-filter: grayscale(0%) !important;
+  }
+
+  /* 2. Fix the name, bio, and link text */
+  .sidebar .author__name,
+  .sidebar .author__bio,
+  .sidebar .author__urls a,
+  .sidebar .author__urls span,
+  .sidebar .author__urls i {
+    color: #222222 !important;
+    opacity: 1 !important;
+    font-weight: 500;
+  }
+
+  /* 3. Fix the hover state (keep it dark when hovering) */
+  .sidebar .author__urls a:hover {
+    color: #000000 !important;
+    text-decoration: underline;
   }
 </style>
